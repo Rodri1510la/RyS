@@ -20,7 +20,7 @@
     a.className = "menu-btn";
     a.href = "menu.html";
     a.setAttribute("aria-label", "Volver al menu");
-    a.textContent = "❤ Menú";
+    a.textContent = "Menú";
     document.body.appendChild(a);
   }
 
